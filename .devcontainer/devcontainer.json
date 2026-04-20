@@ -38,6 +38,8 @@
     }
   },
   "remoteUser": "root",
+  "workspaceMount": "source=/mnt/c/Users/jasienskijx/Documents/LocalDev,target=/workspaces,type=bind,consistency=cached",
+  "workspaceFolder": "/workspaces/localdev-ic-devcontainer",
   "mounts": [
     "source=/home/jasienskijx/.claude,target=/root/.claude,type=bind,consistency=cached"
   ]
