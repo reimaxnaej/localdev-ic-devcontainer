@@ -1,32 +1,7 @@
 // For format details, see https://aka.ms/devcontainer.json. For config options, see the
 {
   "name": "icitylocal-dev",
-  "image": "ghcr.io/reimaxnaej/icitylocal-dev:v1",
-  // Features to add to the dev container. More info: https://containers.dev/features.
-  "features": {
-    "ghcr.io/devcontainers/features/common-utils:2": {},
-    "ghcr.io/devcontainers/features/git:1": {
-      "version": "latest",
-      "ppa": "false"
-    },
-    "ghcr.io/devcontainers/features/python:1": {
-      "version": "latest"
-    },
-    "ghcr.io/jsburckhardt/devcontainer-features/uv:1": {},
-    "ghcr.io/devcontainers/features/terraform:1": {},
-    "ghcr.io/devcontainers-extra/features/checkov:1": {},
-    "ghcr.io/dhoeric/features/trivy:1": {},
-    "ghcr.io/devcontainers/features/azure-cli:1": {
-      "extensions": "azure-devops"
-    },
-    "ghcr.io/devcontainers-extra/features/pre-commit:2": {},
-    "ghcr.io/devcontainers/features/copilot-cli:1": {},
-    "ghcr.io/devcontainers/features/github-cli:1": {},
-    "ghcr.io/devcontainers/features/node:1": {
-      "version": "lts"
-    },
-    "ghcr.io/devcontainers/features/powershell:1": {}
-  },
+  "image": "ghcr.io/reimaxnaej/icitylocal-dev:v2",
   "postCreateCommand": ".devcontainer/post-create.sh",
 
   // Configure tool-specific properties.
